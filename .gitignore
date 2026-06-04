@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# dbt
+mlb_dbt/target/
+mlb_dbt/logs/
+mlb_dbt/dbt_packages/
+
+# Database dumps
+*.dump
+
+# VS Code
+.vscode/

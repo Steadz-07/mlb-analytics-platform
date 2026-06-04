@@ -1,0 +1,392 @@
+[0m21:12:19.522063 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000208010A0830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002087E908E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002080330F890>]}
+
+
+============================== 21:12:19.527676 | f328a571-2f06-4373-961d-9d0387ebbb3c ==============================
+[0m21:12:19.527676 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m21:12:19.528364 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\tomas\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init mlb_dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:12:19.544404 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\tomas\.dbt
+[0m21:12:19.548390 [debug] [MainThread]: Starter project path: C:\Users\tomas\OneDrive\Documentos\mlb_platform\venv\Lib\site-packages\dbt\include\starter_project
+[0m21:12:19.568832 [info ] [MainThread]: Setting up your profile.
+[0m21:14:03.561332 [info ] [MainThread]: Profile mlb_dbt written to C:\Users\tomas\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m21:14:03.563558 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m21:14:03.564502 [info ] [MainThread]: dbt version: 1.12.0-b1
+[0m21:14:03.564923 [info ] [MainThread]: python version: 3.14.3
+[0m21:14:03.565318 [info ] [MainThread]: python path: C:\Users\tomas\OneDrive\Documentos\mlb_platform\venv\Scripts\python.exe
+[0m21:14:03.565709 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:14:03.595597 [info ] [MainThread]: Using profiles dir at C:\Users\tomas\.dbt
+[0m21:14:03.596127 [info ] [MainThread]: Using profiles.yml file at C:\Users\tomas\.dbt\profiles.yml
+[0m21:14:03.596620 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\tomas\OneDrive\Documentos\mlb_platform\mlb_dbt\dbt_project.yml
+[0m21:14:03.597450 [info ] [MainThread]: adapter type: postgres
+[0m21:14:03.597807 [info ] [MainThread]: adapter version: 1.10.0
+[0m21:14:03.735151 [info ] [MainThread]: Configuration:
+[0m21:14:03.735764 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:14:03.736222 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:14:03.736587 [info ] [MainThread]: Required dependencies:
+[0m21:14:03.736991 [debug] [MainThread]: Executing "git --help"
+[0m21:14:03.812858 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:14:03.813425 [debug] [MainThread]: STDERR: "b''"
+[0m21:14:03.813744 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:14:03.814153 [info ] [MainThread]: Connection:
+[0m21:14:03.814586 [info ] [MainThread]:   host: localhost
+[0m21:14:03.815003 [info ] [MainThread]:   port: 5432
+[0m21:14:03.815377 [info ] [MainThread]:   user: mlb_platform
+[0m21:14:03.815752 [info ] [MainThread]:   database: mlb_platform
+[0m21:14:03.816098 [info ] [MainThread]:   schema: public
+[0m21:14:03.816432 [info ] [MainThread]:   connect_timeout: 10
+[0m21:14:03.816800 [info ] [MainThread]:   role: None
+[0m21:14:03.817180 [info ] [MainThread]:   search_path: None
+[0m21:14:03.817487 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:14:03.817802 [info ] [MainThread]:   sslmode: None
+[0m21:14:03.818124 [info ] [MainThread]:   sslcert: None
+[0m21:14:03.818432 [info ] [MainThread]:   sslkey: None
+[0m21:14:03.818733 [info ] [MainThread]:   sslrootcert: None
+[0m21:14:03.819048 [info ] [MainThread]:   application_name: dbt
+[0m21:14:03.819445 [info ] [MainThread]:   retries: 1
+[0m21:14:03.820206 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m21:14:04.276316 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:14:06.964814 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:14:06.965262 [debug] [MainThread]: On debug: select 1 as id
+[0m21:14:06.965547 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:14:07.045720 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "mlb_platform"
+
+[0m21:14:07.204224 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m21:14:07.204986 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m21:14:07.205302 [debug] [MainThread]: On debug: No close available on handle
+[0m21:14:07.205581 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:14:07.206016 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:14:07.206441 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "mlb_platform"
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:14:07.206987 [info ] [MainThread]: Your new dbt project "mlb_dbt" was created!
+Initialized new project in C:\Users\tomas\OneDrive\Documentos\mlb_platform\mlb_dbt\mlb_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:14:07.207635 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m21:14:07.209524 [debug] [MainThread]: Command `dbt init` succeeded at 21:14:07.209217 after 107.87 seconds
+[0m21:14:07.210220 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:14:07.210734 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002080322D350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020803687650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002087E8FB240>]}
+[0m21:14:07.211436 [debug] [MainThread]: Flushing usage events
+[0m21:14:08.000191 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:17:17.705182 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2C64A8440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2C3C08E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2C85FF9D0>]}
+
+
+============================== 21:17:17.711316 | b9743d5b-9ac9-462f-8120-b491ce95e96a ==============================
+[0m21:17:17.711316 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m21:17:17.712139 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\tomas\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:17:17.736375 [info ] [MainThread]: dbt version: 1.12.0-b1
+[0m21:17:17.737052 [info ] [MainThread]: python version: 3.14.3
+[0m21:17:17.737453 [info ] [MainThread]: python path: C:\Users\tomas\OneDrive\Documentos\mlb_platform\venv\Scripts\python.exe
+[0m21:17:17.737817 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:17:17.805740 [info ] [MainThread]: Using profiles dir at C:\Users\tomas\.dbt
+[0m21:17:17.806489 [info ] [MainThread]: Using profiles.yml file at C:\Users\tomas\.dbt\profiles.yml
+[0m21:17:17.807019 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\tomas\OneDrive\Documentos\mlb_platform\dbt_project.yml
+[0m21:17:17.807948 [info ] [MainThread]: adapter type: postgres
+[0m21:17:17.808310 [info ] [MainThread]: adapter version: 1.10.0
+[0m21:17:17.808711 [info ] [MainThread]: Configuration:
+[0m21:17:17.809099 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:17:17.809451 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m21:17:17.809769 [info ] [MainThread]: Required dependencies:
+[0m21:17:17.810155 [debug] [MainThread]: Executing "git --help"
+[0m21:17:17.870619 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:17:17.871215 [debug] [MainThread]: STDERR: "b''"
+[0m21:17:17.871496 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:17:17.871839 [info ] [MainThread]: Connection:
+[0m21:17:17.872226 [info ] [MainThread]:   host: localhost
+[0m21:17:17.872654 [info ] [MainThread]:   port: 5432
+[0m21:17:17.873051 [info ] [MainThread]:   user: postgres
+[0m21:17:17.873450 [info ] [MainThread]:   database: mlb_platform
+[0m21:17:17.873899 [info ] [MainThread]:   schema: public
+[0m21:17:17.874388 [info ] [MainThread]:   connect_timeout: 10
+[0m21:17:17.874737 [info ] [MainThread]:   role: None
+[0m21:17:17.875068 [info ] [MainThread]:   search_path: None
+[0m21:17:17.875415 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:17:17.875879 [info ] [MainThread]:   sslmode: None
+[0m21:17:17.876345 [info ] [MainThread]:   sslcert: None
+[0m21:17:17.876755 [info ] [MainThread]:   sslkey: None
+[0m21:17:17.877112 [info ] [MainThread]:   sslrootcert: None
+[0m21:17:17.877430 [info ] [MainThread]:   application_name: dbt
+[0m21:17:17.877770 [info ] [MainThread]:   retries: 1
+[0m21:17:17.878387 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m21:17:18.330458 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:17:18.429588 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:17:18.430050 [debug] [MainThread]: On debug: select 1 as id
+[0m21:17:18.430376 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:17:18.485298 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+[0m21:17:18.541643 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m21:17:18.542335 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m21:17:18.542847 [debug] [MainThread]: On debug: No close available on handle
+[0m21:17:18.543333 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:17:18.543921 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m21:17:18.544417 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\tomas\OneDrive\Documentos\mlb_platform\dbt_project.yml> not found
+
+[0m21:17:18.544898 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:17:18.546349 [debug] [MainThread]: Command `dbt debug` failed at 21:17:18.546182 after 1.06 seconds
+[0m21:17:18.546798 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:17:18.547258 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2C87A56E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2C8737BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2C834A8B0>]}
+[0m21:17:18.547815 [debug] [MainThread]: Flushing usage events
+[0m21:17:19.278600 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:17:40.499229 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B126458440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B123BB0F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B1285AF9D0>]}
+
+
+============================== 21:17:40.504514 | e364aaf0-4f69-4272-b37d-317f4144a27b ==============================
+[0m21:17:40.504514 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m21:17:40.505189 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\tomas\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:17:40.524411 [info ] [MainThread]: dbt version: 1.12.0-b1
+[0m21:17:40.525022 [info ] [MainThread]: python version: 3.14.3
+[0m21:17:40.525452 [info ] [MainThread]: python path: C:\Users\tomas\OneDrive\Documentos\mlb_platform\venv\Scripts\python.exe
+[0m21:17:40.525869 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:17:40.588048 [info ] [MainThread]: Using profiles dir at C:\Users\tomas\.dbt
+[0m21:17:40.588701 [info ] [MainThread]: Using profiles.yml file at C:\Users\tomas\.dbt\profiles.yml
+[0m21:17:40.589274 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\tomas\OneDrive\Documentos\mlb_platform\dbt_project.yml
+[0m21:17:40.590499 [info ] [MainThread]: adapter type: postgres
+[0m21:17:40.591103 [info ] [MainThread]: adapter version: 1.10.0
+[0m21:17:40.591791 [info ] [MainThread]: Configuration:
+[0m21:17:40.592316 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:17:40.592784 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m21:17:40.593232 [info ] [MainThread]: Required dependencies:
+[0m21:17:40.593645 [debug] [MainThread]: Executing "git --help"
+[0m21:17:40.656181 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:17:40.656691 [debug] [MainThread]: STDERR: "b''"
+[0m21:17:40.657010 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:17:40.657473 [info ] [MainThread]: Connection:
+[0m21:17:40.657951 [info ] [MainThread]:   host: localhost
+[0m21:17:40.658347 [info ] [MainThread]:   port: 5432
+[0m21:17:40.658825 [info ] [MainThread]:   user: postgres
+[0m21:17:40.659353 [info ] [MainThread]:   database: mlb_platform
+[0m21:17:40.659745 [info ] [MainThread]:   schema: public
+[0m21:17:40.660102 [info ] [MainThread]:   connect_timeout: 10
+[0m21:17:40.660459 [info ] [MainThread]:   role: None
+[0m21:17:40.660809 [info ] [MainThread]:   search_path: None
+[0m21:17:40.661137 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:17:40.661458 [info ] [MainThread]:   sslmode: None
+[0m21:17:40.661827 [info ] [MainThread]:   sslcert: None
+[0m21:17:40.662230 [info ] [MainThread]:   sslkey: None
+[0m21:17:40.662693 [info ] [MainThread]:   sslrootcert: None
+[0m21:17:40.663049 [info ] [MainThread]:   application_name: dbt
+[0m21:17:40.663388 [info ] [MainThread]:   retries: 1
+[0m21:17:40.663993 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m21:17:41.182105 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:17:41.267083 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:17:41.267454 [debug] [MainThread]: On debug: select 1 as id
+[0m21:17:41.267707 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:17:41.321531 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+[0m21:17:41.369595 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m21:17:41.370090 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m21:17:41.370476 [debug] [MainThread]: On debug: No close available on handle
+[0m21:17:41.370822 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:17:41.371354 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m21:17:41.371742 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\tomas\OneDrive\Documentos\mlb_platform\dbt_project.yml> not found
+
+[0m21:17:41.372132 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:17:41.373457 [debug] [MainThread]: Command `dbt debug` failed at 21:17:41.373312 after 1.12 seconds
+[0m21:17:41.374063 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:17:41.374392 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B1287556E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B1286E7BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B1282FA8B0>]}
+[0m21:17:41.374800 [debug] [MainThread]: Flushing usage events
+[0m21:17:42.116262 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:18:18.124985 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019588A38440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019586188E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001958AB8F9D0>]}
+
+
+============================== 21:18:18.129991 | 1e6c8692-bd46-4bdb-9e89-92b306f61b4e ==============================
+[0m21:18:18.129991 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m21:18:18.130695 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\tomas\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:18:18.150749 [info ] [MainThread]: dbt version: 1.12.0-b1
+[0m21:18:18.151287 [info ] [MainThread]: python version: 3.14.3
+[0m21:18:18.151707 [info ] [MainThread]: python path: C:\Users\tomas\OneDrive\Documentos\mlb_platform\venv\Scripts\python.exe
+[0m21:18:18.152094 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:18:18.209119 [info ] [MainThread]: Using profiles dir at C:\Users\tomas\.dbt
+[0m21:18:18.209803 [info ] [MainThread]: Using profiles.yml file at C:\Users\tomas\.dbt\profiles.yml
+[0m21:18:18.210284 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\tomas\OneDrive\Documentos\mlb_platform\dbt_project.yml
+[0m21:18:18.211125 [info ] [MainThread]: adapter type: postgres
+[0m21:18:18.211502 [info ] [MainThread]: adapter version: 1.10.0
+[0m21:18:18.211928 [info ] [MainThread]: Configuration:
+[0m21:18:18.212316 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:18:18.212783 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m21:18:18.213205 [info ] [MainThread]: Required dependencies:
+[0m21:18:18.213549 [debug] [MainThread]: Executing "git --help"
+[0m21:18:18.267229 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:18:18.267713 [debug] [MainThread]: STDERR: "b''"
+[0m21:18:18.267986 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:18:18.268390 [info ] [MainThread]: Connection:
+[0m21:18:18.268863 [info ] [MainThread]:   host: localhost
+[0m21:18:18.269323 [info ] [MainThread]:   port: 5432
+[0m21:18:18.269732 [info ] [MainThread]:   user: postgres
+[0m21:18:18.270159 [info ] [MainThread]:   database: mlb_platform
+[0m21:18:18.270589 [info ] [MainThread]:   schema: public
+[0m21:18:18.270999 [info ] [MainThread]:   connect_timeout: 10
+[0m21:18:18.271434 [info ] [MainThread]:   role: None
+[0m21:18:18.271759 [info ] [MainThread]:   search_path: None
+[0m21:18:18.272087 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:18:18.272428 [info ] [MainThread]:   sslmode: None
+[0m21:18:18.272774 [info ] [MainThread]:   sslcert: None
+[0m21:18:18.273115 [info ] [MainThread]:   sslkey: None
+[0m21:18:18.273458 [info ] [MainThread]:   sslrootcert: None
+[0m21:18:18.273874 [info ] [MainThread]:   application_name: dbt
+[0m21:18:18.274246 [info ] [MainThread]:   retries: 1
+[0m21:18:18.274856 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m21:18:18.658626 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:18:18.740714 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:18:18.741110 [debug] [MainThread]: On debug: select 1 as id
+[0m21:18:18.741381 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:18:18.793553 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+
+[0m21:18:18.838033 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m21:18:18.838480 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m21:18:18.838765 [debug] [MainThread]: On debug: No close available on handle
+[0m21:18:18.839033 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:18:18.839456 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m21:18:18.839843 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\tomas\OneDrive\Documentos\mlb_platform\dbt_project.yml> not found
+
+[0m21:18:18.840373 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "postgres"
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:18:18.841519 [debug] [MainThread]: Command `dbt debug` failed at 21:18:18.841369 after 0.91 seconds
+[0m21:18:18.841951 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:18:18.842260 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001958AD356E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001958ACC7BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001958A8DA8B0>]}
+[0m21:18:18.842620 [debug] [MainThread]: Flushing usage events
+[0m21:18:19.562880 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:21:42.318016 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279C0268440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279BD9B4F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279C23BF9D0>]}
+
+
+============================== 21:21:42.322097 | f3a58ef7-ddfa-4a85-b94b-0d6ba42557bc ==============================
+[0m21:21:42.322097 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m21:21:42.322744 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\tomas\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:21:42.338677 [info ] [MainThread]: dbt version: 1.12.0-b1
+[0m21:21:42.339172 [info ] [MainThread]: python version: 3.14.3
+[0m21:21:42.339624 [info ] [MainThread]: python path: C:\Users\tomas\OneDrive\Documentos\mlb_platform\venv\Scripts\python.exe
+[0m21:21:42.340075 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:21:42.393901 [info ] [MainThread]: Using profiles dir at C:\Users\tomas\.dbt
+[0m21:21:42.394436 [info ] [MainThread]: Using profiles.yml file at C:\Users\tomas\.dbt\profiles.yml
+[0m21:21:42.394858 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\tomas\OneDrive\Documentos\mlb_platform\dbt_project.yml
+[0m21:21:42.395874 [info ] [MainThread]: adapter type: postgres
+[0m21:21:42.396316 [info ] [MainThread]: adapter version: 1.10.0
+[0m21:21:42.396759 [info ] [MainThread]: Configuration:
+[0m21:21:42.397130 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:21:42.397489 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m21:21:42.397831 [info ] [MainThread]: Required dependencies:
+[0m21:21:42.398222 [debug] [MainThread]: Executing "git --help"
+[0m21:21:42.450388 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:21:42.450928 [debug] [MainThread]: STDERR: "b''"
+[0m21:21:42.451221 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:21:42.451608 [info ] [MainThread]: Connection:
+[0m21:21:42.451976 [info ] [MainThread]:   host: localhost
+[0m21:21:42.452331 [info ] [MainThread]:   port: 5432
+[0m21:21:42.452690 [info ] [MainThread]:   user: postgres
+[0m21:21:42.453097 [info ] [MainThread]:   database: mlb_platform
+[0m21:21:42.453540 [info ] [MainThread]:   schema: public
+[0m21:21:42.453961 [info ] [MainThread]:   connect_timeout: 10
+[0m21:21:42.454358 [info ] [MainThread]:   role: None
+[0m21:21:42.454718 [info ] [MainThread]:   search_path: None
+[0m21:21:42.455095 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:21:42.455492 [info ] [MainThread]:   sslmode: None
+[0m21:21:42.455857 [info ] [MainThread]:   sslcert: None
+[0m21:21:42.456178 [info ] [MainThread]:   sslkey: None
+[0m21:21:42.456526 [info ] [MainThread]:   sslrootcert: None
+[0m21:21:42.456847 [info ] [MainThread]:   application_name: dbt
+[0m21:21:42.457149 [info ] [MainThread]:   retries: 1
+[0m21:21:42.457785 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m21:21:42.844835 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:21:42.932463 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:21:42.932906 [debug] [MainThread]: On debug: select 1 as id
+[0m21:21:42.933232 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:21:43.029772 [debug] [MainThread]: SQL status: SELECT 1 in 0.096 seconds
+[0m21:21:43.030749 [debug] [MainThread]: On debug: Close
+[0m21:21:43.031144 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:21:43.031604 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:21:43.032062 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\tomas\OneDrive\Documentos\mlb_platform\dbt_project.yml> not found
+
+[0m21:21:43.033230 [debug] [MainThread]: Command `dbt debug` failed at 21:21:43.033117 after 0.91 seconds
+[0m21:21:43.033552 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:21:43.033887 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279C25656E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279C24F7BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279C11368B0>]}
+[0m21:21:43.034503 [debug] [MainThread]: Flushing usage events
+[0m21:21:43.825726 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:18:09.335114 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A99508440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A96C70E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A9B6C79D0>]}
+
+
+============================== 21:18:09.343832 | aeca53e0-e63d-47d7-b1d5-088e1d8bcf86 ==============================
+[0m21:18:09.343832 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m21:18:09.344581 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\tomas\\.dbt', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:18:09.345056 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\tomas\OneDrive\Documentos\mlb_platform\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m21:18:09.346064 [debug] [MainThread]: Command `dbt run` failed at 21:18:09.345959 after 0.19 seconds
+[0m21:18:09.346378 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A9B639CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A9B6529F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A9B720E20>]}
+[0m21:18:09.346707 [debug] [MainThread]: Flushing usage events
+[0m21:18:10.118303 [debug] [MainThread]: An error was encountered while trying to flush usage events
