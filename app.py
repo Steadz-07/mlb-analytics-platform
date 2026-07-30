@@ -17,20 +17,20 @@ st.set_page_config(
 )
 
 #Database conneciton
-@st.cache_resource
-def get_connection():
-    return psycopg2.connect(
+@st.cache_data(ttl=600)
+def run_query(query):
+    conn = psycopg2.connect(
         host=os.getenv('DB_HOST'),
         port=os.getenv('DB_PORT'),
         dbname=os.getenv('DB_NAME'),
         user=os.getenv('DB_USER'),
         password=os.getenv('DB_PASSWORD')
     )
-
-@st.cache_data
-def run_query(query):
-    conn = get_connection()
-    return pd.read_sql(query, conn)
+    try:
+        df = pd.read_sql(query, conn)
+        return df
+    finally:
+        conn.close()
 
 #Title and Markdown
 st.title("⚾ MLB Analytics Dashboard")
